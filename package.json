@@ -57,7 +57,7 @@
   "dependencies": {
     "spritesmith": "~0.18.0",
     "json2css": "~4.4.0",
-    "underscore": "~1.4.2",
+    "underscore": "~1.13.8",
     "url2": "1.0.0"
   },
   "_devDependencies": {
@@ -65,7 +65,7 @@
     "grunt-contrib-clean": "~0.3.2"
   },
   "devDependencies": {
-    "grunt": "~0.4.2",
+    "grunt": "~1.6.1",
     "grunt-contrib-nodeunit": "~0.1.2",
     "grunt-contrib-clean": "~0.4.0",
     "grunt-contrib-jshint": "~0.7.2"
